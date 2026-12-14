@@ -1,0 +1,128 @@
+{
+  "kind": "weekly",
+  "label": "",
+  "issueNo": "024",
+  "issueDate": "14 DEC 2026",
+  "tagline": "Suisei's Sony debut single dropped Wednesday. She was back on THE FIRST TAKE 48 hours later. Nashiro Nana is 40 and ten times more popular for saying so. The NIJISANJI Girls Idol Festival lineup is locked. Shattered Legends has one more Friday.",
+  "inThisIssue": [
+    "Hoshimachi Suisei's 'Datte Boku wa' releases December 9 as her Sony Music Echoes debut single — answer song to Stellar Stellar; two-disc ¥7,500 limited set; THE FIRST TAKE BIBBIDIBA live arrangement premieres December 11, first channel appearance in four years",
+    "NIJISANJI Girls Idol Festival Prism Stage December 20 full roster confirmed — Lize Helesta, Lulu Suzuhara, Kokoro Amamiya among the eight headliners; Iris Stage December 19 set; both days streaming on Niconico",
+    "Nashiro Nana reveals she is 40 years old; subscriber count grows tenfold to over 20,000 in a week — international coverage from Automaton and Dexerto",
+    "The Tea Corner"
+  ],
+  "lead": {
+    "kicker": "TOP SIGNAL",
+    "title": "Hoshimachi Suisei's 'Datte Boku wa' releases December 9 as her Sony Music Echoes debut single; returns to THE FIRST TAKE December 11 for a live-arrangement BIBBIDIBA — first channel appearance in four years",
+    "body": "Hoshimachi Suisei's major-label debut single Datte Boku wa launched December 9 through Sony Music Echoes. The release had been building since the announcement at her Fukuoka Arena tour finale earlier this year: a two-disc limited edition at ¥7,500, with Disc 2 collecting BIBBIDIBA and I don't care alongside the new lead track. Datte Boku wa is an answer song to Stellar Stellar, Suisei's breakthrough original from 2021, and the structural relationship between the two tracks has been the main critical frame since the announcement — the December 9 release gave fans their first full listen to how that answer actually lands. Two days later, on December 11, Suisei returned to THE FIRST TAKE for episode 734, her first appearance on the channel since February 2023, nearly four years. The session was a specially arranged live version of BIBBIDIBA produced by original composer Tsumiki, with live musicians and staging designed to reference the song's visual world from the original music video. The two releases in a 48-hour window — the major-label debut single on Wednesday, THE FIRST TAKE on Friday — concentrated what had been months of anticipation into a single week. The Sony Music Echoes deal and the accompanying WME partnership were announced at the same Fukuoka finale; Datte Boku wa is the first release under those agreements. No chart figures were confirmed before this edition went to print."
+  },
+  "stories": [
+    {
+      "num": "01",
+      "color": "#ff4fa3",
+      "date": "11 DEC",
+      "href": "https://critrole.com/programming-schedule-week-of-december-7th-2026/",
+      "title": "Shattered Legends episode 5 'The Spherical City' airs December 11 — the Critical Role x hololive production Daggerheart actual play enters its penultimate episode; series finale on December 18",
+      "blurb": "The fifth episode of Shattered Legends, The Spherical City, aired December 11 at 6:00 PM PT on Nerissa Ravencroft's YouTube channel and Beacon.tv, leaving one episode remaining before the December 18 finale. Matthew Mercer continues as GM; Nerissa Ravencroft, Mori Calliope, Shiori Novella, Gigi Murin, and Marisha Ray make up the cast in Exandria. A Cooldown companion episode releases after each main episode. The six-part series co-produced by Critical Role and hololive production has run to its established Friday slot without interruption through five episodes; the finale is next Friday, December 18."
+    },
+    {
+      "num": "02",
+      "color": "#36d6e7",
+      "date": "07 DEC",
+      "href": "https://www.nijisanji.jp/news/i9kert9u7ps",
+      "title": "NIJISANJI 'Happiness Gifts ~Winter Date 2026~' goes on sale December 7 — ten gift sets curated by the livers; EN voice pack 'White Journey' opens December 7 at 02:00 PST",
+      "blurb": "ANYCOLOR opened the NIJISANJI Happiness Gifts Winter Date 2026 goods sale on December 7 at 19:00 JST through the Nijisanji Official Store. Ten gift sets were available, each curated directly by the livers as the gift selection concept. The EN component, the Winter Date 2026 Voice White Journey pack, launched simultaneously on the EN store at 02:00 PST on December 7. The Happiness Gifts series is ANYCOLOR's recurring seasonal goods format in which livers directly select and configure gift set contents; the winter edition is an annual window in the NIJISANJI merchandise calendar."
+    },
+    {
+      "num": "03",
+      "color": "#c6ff3d",
+      "date": "08 DEC",
+      "href": "https://www.anycolor.co.jp/en/news/tyibyhe2j",
+      "title": "NIJISANJI Girls Idol Festival Prism Stage December 20 full roster confirmed — Lize Helesta, Lulu Suzuhara, Kokoro Amamiya, Rika Igarashi, Riko Shiga, Tamako Kirara, Berry Saotome, Suzuna Nanase",
+      "blurb": "ANYCOLOR confirmed the full Prism Stage lineup for the NIJISANJI Girls Idol Festival at INTEX Osaka Hall 5 on December 20: Lize Helesta, Lulu Suzuhara, Kokoro Amamiya, Rika Igarashi, Riko Shiga, Tamako Kirara, Berry Saotome, and Suzuna Nanase. The December 19 Iris Stage — Mito Tsukino, Rena Yorumi, Ratna Petit, Karuta Yamagami, Nozomi Ishigami, Meruto Kuramochi, Ruri Shioriha, and Toto Tatsuden — was confirmed earlier. Both days stream on Niconico. Doors open at 17:00 JST on December 19 and 16:00 JST on December 20. The event is ANYCOLOR's major year-end live production for the girls' talent cohort."
+    },
+    {
+      "num": "04",
+      "color": "#9b6bff",
+      "date": "11 DEC",
+      "href": "https://www.dexerto.com/twitch/vtuber-goes-viral-explaining-her-rare-disease-after-twitch-partner-mocks-her-voice-3436128/",
+      "title": "Twitch VTuber Novi goes viral December 11 after Twitch Partner MilkieNyan mocks her voice in her own chat — Novi has a rare genetic condition; MilkieNyan apologizes on X",
+      "blurb": "Independent Twitch VTuber Novi went viral on December 11 after posting a screenshot of Twitch Partner MilkieNyan mocking her voice in her own chat. Novi explained publicly that her voice is affected by a rare genetic condition and is not a performance affectation. MilkieNyan was banned from Novi's chat and subsequently apologized on X, stating she was unaware of Novi's condition. The incident drew significant engagement across VTuber social spaces, primarily framed as a disability awareness moment; Novi gained substantial new followers in the 24-hour window following the post. No agency affiliation was given for either party."
+    },
+    {
+      "num": "05",
+      "color": "#ff4fa3",
+      "date": "09 DEC",
+      "href": "https://collabo-cafe.com/en/events/collabo/nijisanji-shop-tieup-round1-girls-idol-festival-2026-2027/",
+      "title": "NIJISANJI Girls Idol Festival x Round One collaboration opens December 17 through January 31, 2027 — in-store goods and prizes at participating Round One arcade and bowling centers nationwide",
+      "blurb": "A collaboration between the NIJISANJI Girls Idol Festival and Round One arcade and bowling centers was announced this week, running from December 17, 2026 through January 31, 2027 at participating Round One locations. Round One operates a nationwide chain of entertainment centers in Japan with an established track record of VTuber and anime IP collaborations. The campaign is timed to run alongside and extend the momentum of the December 19-20 live event. Specific in-store goods, crane game prizes, and the full list of participating locations were to be detailed ahead of the December 17 opening."
+    }
+  ],
+  "indieSubhead": "NO AGENCY, NO PROBLEM — NEWS FROM THE SELF-MADE CORNER OF THE SCENE",
+  "indies": [
+    {
+      "num": "01",
+      "color": "#ff4fa3",
+      "date": "06 DEC",
+      "href": "https://automaton-media.com/en/news/japanese-vtubers-followers-increase-tenfold-after-she-confesses-to-being-40-years-old/",
+      "title": "Independent VTuber Nashiro Nana reveals she is 40 years old — subscriber count grows tenfold to over 20,000 in one week; viewer demographics flip; international coverage from Automaton and Dexerto",
+      "blurb": "Japanese independent VTuber Nashiro Nana revealed her age publicly at her July birthday stream and uploaded a follow-up video on December 6 detailing what happened next: her subscriber count grew tenfold, reaching over 20,000. The demographic shift was extreme — viewers under 25 dropped from 14.4% to 1.3% of her audience while overall engagement rose. The December 6 video was picked up by Automaton and Dexerto this week, bringing the story to English-language audiences. Nashiro Nana operates fully independently with no agency affiliation. The story circulated widely as an example of a creator building an audience by being exactly who they are, not performing an expected demographic fit."
+    }
+  ],
+  "onAirSubhead": "NOTABLE SLOTS WORTH CLEARING YOUR CALENDAR FOR · ALL TIMES LOCAL-ISH",
+  "onAir": [
+    {
+      "when": "FRI · 18 DEC · 18:00 PT",
+      "title": "Shattered Legends series finale ep 6 — Critical Role x hololive production, Beacon.tv and Nerissa Ravencroft YouTube",
+      "desc": "Series finale of the six-part Daggerheart actual play; Matthew Mercer as GM; Nerissa Ravencroft, Mori Calliope, Shiori Novella, Gigi Murin, Marisha Ray; five episodes of Exandrian setup closes this Friday",
+      "tag": "EVENT",
+      "tagColor": "#36d6e7"
+    },
+    {
+      "when": "SAT-SUN · 19-20 DEC · INTEX OSAKA HALL 5",
+      "title": "NIJISANJI Girls Idol Festival",
+      "desc": "Iris Stage Dec 19: Mito Tsukino, Rena Yorumi, Ratna Petit, Karuta Yamagami, Nozomi Ishigami, Meruto Kuramochi, Ruri Shioriha, Toto Tatsuden; Prism Stage Dec 20: Lize Helesta, Lulu Suzuhara, Kokoro Amamiya, Rika Igarashi, Riko Shiga, Tamako Kirara, Berry Saotome, Suzuna Nanase; streaming on Niconico",
+      "tag": "EVENT",
+      "tagColor": "#9b6bff"
+    },
+    {
+      "when": "THU · 17 DEC – 31 JAN",
+      "title": "NIJISANJI Girls Idol Festival x Round One — participating locations nationwide",
+      "desc": "In-store goods and crane prizes at Round One arcade and bowling centers; runs alongside and extends the Girls Idol Festival campaign; full list of participating locations to be confirmed at opening",
+      "tag": "EVENT",
+      "tagColor": "#36d6e7"
+    },
+    {
+      "when": "FRI · 26 DEC",
+      "title": "NIJISANJI 7 Colors — Takara Tomy trading card game launch + Nijinana Start Ceremony",
+      "desc": "Physical trading card game launch; Nijinana Start Ceremony event alongside; details and participating livers to be confirmed ahead of release",
+      "tag": "◆ DROP",
+      "tagColor": "#c6ff3d"
+    },
+    {
+      "when": "FRI-SAT · 23-24 JAN · KBS HALL SEOUL",
+      "title": "hololive Our New Symphony — orchestral concert at KBS Hall Yeouido",
+      "desc": "COVER Corporation x SMG Holdings; live orchestra performing rearranged hololive original songs; ticket reservations expected to open in December; talents and program TBA",
+      "tag": "EVENT",
+      "tagColor": "#ff4fa3"
+    }
+  ],
+  "tea": [
+    {
+      "color": "#ff4fa3",
+      "text": "The /vt/ Suisei Datte Boku wa release day thread opened at approximately 00:01 JST on December 9 and ran the entire calendar day. The thread had been predicting Wednesday would be a large streaming day since the JOYSOUND campaign announcement two weeks ago; that prediction was correct; the thread spent its first three hours noting the prediction was correct before moving to the song. The main structural question was whether Datte Boku wa as an answer song to Stellar Stellar lands or whether the five-year gap creates an expectation the new track cannot meet. The thread divided along a line the thread itself identified: listeners who encountered Stellar Stellar during the 2021 clip era versus listeners who came to Suisei through BIBBIDIBA and the World Tour. Camp one found the answer satisfying. Camp two found the answer addressing a question they had not been asking. Word on /vt/ is that both camps agree it is a good song. The camps disagree on what that means. The Sony deal generated a fork thread. The fork thread spent four hours on what a WME partnership does for a VTuber's touring radius and whether the answer is 'the same as before but with better infrastructure' or 'structurally different in a way we cannot assess yet.' The fork thread concluded both are plausible. The fork thread considers this unsatisfying. The fork thread is monitoring for February tour announcements."
+    },
+    {
+      "color": "#36d6e7",
+      "text": "The /vt/ Suisei THE FIRST TAKE thread opened December 11 at approximately 22:01 JST, two minutes after the video went live. Its first observation was that the arrangement is live-band, not vocal-over-track, which the thread noted is the THE FIRST TAKE format and not a surprise, but which the thread still felt needed to be established before proceeding. The main critical discussion organized around Tsumiki's arrangement choices: specifically, which elements of the BIBBIDIBA production were translated into the live-band format and which were replaced by analogues. The thread identified four translation points, agreed on three, and has been arguing about the fourth since page two. The fourth point is a specific fill in the second verse. The thread cannot agree on whether the fill is an improvement, a correct translation, or a loss. The fill is eleven notes. The thread has several hundred posts about the eleven notes. Word on /vt/ is that the question is not whether the performance was good. The question is whether the specific eleven notes are the correct eleven notes. The thread considers this the right question. The thread has not resolved it."
+    },
+    {
+      "color": "#c6ff3d",
+      "text": "The /vt/ Nashiro Nana thread opened December 7 and immediately divided into two parallel discussions. The first: whether a VTuber revealing her age is news, and if so what kind. The second: whether the demographic data she published — the collapse of her under-25 viewership from 14.4 to 1.3 percent — is a cautionary statistic or a success story. The thread concluded both discussions are correct simultaneously and that this is the most interesting thing about the story. A third thread arrived at page four asking why Dexerto covered this. The third thread received more engagement than the other two combined. Its thesis is that the story is not about age but about authenticity math: the proposition that a creator gaining a niche audience of people who actually want what they are making is a better outcome than a large audience with misaligned expectations, and that the demographic data is the receipt. Word on /vt/ is that the third thread has not convinced the second thread. The second thread has updated its model to include the possibility that both are right. The thread is waiting for Nashiro Nana's subscriber data at the end of Q1 2027 before updating further."
+    },
+    {
+      "color": "#ff4fa3",
+      "text": "The Phase Connect Filian thread has updated the header of its operational document. The document now reads: 'DEBUT DELAYED | 2026.' The thread treats this as a significant development. The significance the thread assigns is not that the debut is delayed — the thread has been tracking that since October — but that the word 2026 is now in the header, which the thread reads as a formal acknowledgment that the debut window has not closed, the year has not ended, and the door has not opened. The thread's Quiet Period, which the board declared two weeks ago, has been reclassified. The reclassification is not to Active. The reclassification is to something the thread is calling the Named Period, defined as the phase in which the absence has a header label. The entry for the door just opens one day has been updated once this week to note that the header update is not the door opening. The thread agrees. The thread is monitoring the remaining eighteen days of 2026 without expectation. The thread considers this methodologically consistent with every other phase of this thread. Word on /vt/ is that the glossary now has ten entries. Nine entries are contested. The tenth entry defines contested. It is also contested."
+    }
+  ],
+  "footerNote": "Next signal drops Monday, 21 December — the debrief after the Shattered Legends finale on Friday, three days into the NIJISANJI Girls Idol Festival weekend, and four days from Christmas. 2026's final stretch is running. See you in seven."
+}
