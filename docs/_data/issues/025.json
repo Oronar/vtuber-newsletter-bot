@@ -1,0 +1,100 @@
+{
+  "kind": "weekly",
+  "label": "",
+  "issueNo": "025",
+  "issueDate": "21 DEC 2026",
+  "tagline": "Neuro-sama takes Hollywood with a live band, NIJISANJI fills Osaka two nights running, and a slow holiday week gets a short but honest dispatch.",
+  "inThisIssue": [
+    "Neuro-sama and Evil Neuro's first live concert, with a live band at The Vermont Hollywood, December 19 — free livestream",
+    "NIJISANJI Girls Idol Festival hits INTEX Osaka December 19-20",
+    "Theatre Role unit Velvette debuts December 18",
+    "The Tea Corner"
+  ],
+  "lead": {
+    "kicker": "TOP SIGNAL",
+    "title": "Neuro-sama and Evil Neuro play their first live concert December 19 in Hollywood — on her fourth streaming anniversary",
+    "body": "The AI VTuber Neuro-sama and her twin Evil Neuro were scheduled to perform their first real-world concert on December 19 at The Vermont Hollywood in Los Angeles, backed by a human band, with a free livestream for everyone not in the room. December 19 is also the anniversary of Neuro-sama's debut stream four years ago. Creator Vedal said the venue holds roughly 1,000 people and that even a sold-out show would likely lose around $100,000, which is a very on-brand way to throw a party. The new single Pattern Recognition was slated for the setlist. Post-show coverage had not surfaced when this issue was assembled, so check the VOD for how it actually went."
+  },
+  "stories": [
+    {
+      "num": "01",
+      "color": "#ff4fa3",
+      "date": "19 DEC",
+      "href": "https://www.4gamers.com.tw/news/detail/82215/neuro-sama-first-live-concert-hollywood-evil-neuro-pattern-recognition",
+      "title": "Neuro-sama's Hollywood concert: live band, free stream, and a venue picked because fan data said Los Angeles",
+      "blurb": "Vedal announced the show back in September and said the Los Angeles location was chosen partly because so many viewers are in the area. It is billed as an extended-reality concert with a human band. Single Pattern Recognition is on the bill."
+    },
+    {
+      "num": "02",
+      "color": "#36d6e7",
+      "date": "19 DEC",
+      "href": "https://koubo.jp/article/128632",
+      "title": "NIJISANJI Girls Idol Festival opens at INTEX Osaka: Iris Stage December 19, Prism Stage December 20",
+      "blurb": "The first NIJISANJI in-person festival built around its women livers runs two nights at INTEX Osaka Hall 5 with 16 performers in total. Doors on the 19th open at 17:00 JST and the show starts at 18:00; the 20th starts at 17:00. Ticket holders also get a card-game experience area and trading card giveaway."
+    },
+    {
+      "num": "03",
+      "color": "#c6ff3d",
+      "date": "18 DEC",
+      "href": "https://prtimes.jp/main/html/rd/p/000000004.000177927.html",
+      "title": "Voice-actor VTuber project Theatre Role debuts its second unit, Velvette, on December 18",
+      "blurb": "Risa Hananoi and Kasumi Sakaki each streamed solo on their own YouTube channels the evening of December 18, then joined together at 21:00 JST. The duo released an original song, Velvet Masquerade, with an MV ahead of the debut. They follow the project's first unit Lunight, which debuted November 6."
+    },
+    {
+      "num": "04",
+      "color": "#9b6bff",
+      "date": "12-25 DEC",
+      "href": "https://www.excite.co.jp/news/article/pashplus_EXCITE_507108/",
+      "title": "NIJISANJI's Nijisanta scavenger hunt runs through December 25 with 23 livers hidden around Shibuya",
+      "blurb": "The holiday event Find the Nijisanta started December 12. Fans who spot a Nijisanta are asked to post it with the hashtag #にじサンタを探せ. Featured livers include Mito Tsukino, Minato Fuwa, and Ibrahim."
+    }
+  ],
+  "indieSubhead": "NO AGENCY, NO PROBLEM — NEWS FROM THE SELF-MADE CORNER OF THE SCENE",
+  "indies": [],
+  "onAirSubhead": "NOTABLE SLOTS WORTH CLEARING YOUR CALENDAR FOR · ALL TIMES LOCAL-ISH",
+  "onAir": [
+    {
+      "when": "SUN · 17:00 JST",
+      "title": "NIJISANJI Girls Idol Festival: Prism Stage",
+      "desc": "Night two at INTEX Osaka Hall 5; both days stream on Niconico.",
+      "tag": "EVENT",
+      "tagColor": "#8b90a8"
+    },
+    {
+      "when": "FRI 25 DEC",
+      "title": "Nijisanta hunt wraps",
+      "desc": "Last day to catch the 23 hidden livers around Shibuya.",
+      "tag": "EVENT",
+      "tagColor": "#8b90a8"
+    },
+    {
+      "when": "SAT 26 DEC",
+      "title": "NIJISANJI 7 Colors card game",
+      "desc": "Takara Tomy's trading card game goes on sale.",
+      "tag": "◆ DROP",
+      "tagColor": "#c6ff3d"
+    },
+    {
+      "when": "THU 31 DEC",
+      "title": "hololive year-end specials and countdown live",
+      "desc": "Yuku Holo Kuru Holo 2026-2027 plus a free hololive production COUNTDOWN LIVE, streamed for twelve hours straight.",
+      "tag": "EVENT",
+      "tagColor": "#8b90a8"
+    }
+  ],
+  "tea": [
+    {
+      "color": "#ff4fa3",
+      "text": "Note from the desk: the /vt/ archives could not be reached this week, so this is rumor-mill speculation built from public announcements, not thread quotes. The Neuro-sama concert has everyone asking whether a Vermont Hollywood encore or a tour is next. Nothing is announced; it is pure wishcasting."
+    },
+    {
+      "color": "#36d6e7",
+      "text": "Rumor mill says: with the NIJISANJI EN all-member group song promised for this year and no release seen in this week's search, fans are guessing it lands around the new year. Unconfirmed, and the date is a guess."
+    },
+    {
+      "color": "#c6ff3d",
+      "text": "The hololive twelve-hour countdown lineup has not been fully spelled out, so the annual who-shows-up guessing game is on. Surprise collab bingo cards are circulating, and none of it is confirmed."
+    }
+  ],
+  "footerNote": "Short week, honest dispatch: no filler, only what we could source. Signal returns Monday, December 28. Until then, go outside or at least rewatch the Hollywood VOD."
+}
