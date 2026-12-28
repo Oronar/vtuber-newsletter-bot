@@ -1,0 +1,81 @@
+{
+  "kind": "weekly",
+  "label": "",
+  "issueNo": "026",
+  "issueDate": "28 DEC 2026",
+  "tagline": "Sanrio's virtual festival returns for 2027, Pekora cracks YouTube Gaming's top three for the year, and hololive preps a 12-hour New Year's Eve marathon. A quiet holiday week, so a short dispatch.",
+  "inThisIssue": [
+    "Sanrio Virtual Festival 2027 dated for February 20 to March 7 in Virtual Sanrio Puroland",
+    "Usada Pekora lands third among all YouTube Gaming streamers for 2026",
+    "hololive's 12-hour New Year's Eve stream is set for December 31",
+    "The Tea Corner"
+  ],
+  "lead": {
+    "kicker": "TOP SIGNAL",
+    "title": "Sanrio Virtual Festival 2027 announced for February 20 to March 7 in Virtual Sanrio Puroland",
+    "body": "Sanrio announced on December 21 that its VRChat-based virtual festival returns in 2027, running February 20 to March 7 inside Virtual Sanrio Puroland. Early sales of a Standard Plus ticket have started, with a bonus headpiece for anyone who buys by January 17, 2027. The performer lineup has not been revealed yet and is promised in later announcements. The 2026 edition featured VTubers from Nijisanji, hololive, Nanashi Inc. and Kamitsubaki, so expect the guest list reveal to be worth watching."
+  },
+  "stories": [
+    {
+      "num": "01",
+      "color": "#ff4fa3",
+      "date": "21 DEC",
+      "href": "https://www.moguravr.com/sanrio-virtual-festival-2027-announced/",
+      "title": "Sanrio Virtual Festival 2027 gets dates, tickets and zero performer names so far",
+      "blurb": "The festival runs February 20 to March 7, 2027 in Virtual Sanrio Puroland on VRChat. Standard Plus tickets are on early sale with a headpiece bonus through January 17. Lineup details are coming in follow-up announcements."
+    },
+    {
+      "num": "02",
+      "color": "#36d6e7",
+      "date": "21 DEC",
+      "href": "https://www.4gamers.com.tw/news/detail/84159/usada-pekora-youtube-gaming-2026-world-third-most-watched-streamer",
+      "title": "Usada Pekora finishes 2026 as the third most-watched YouTube Gaming streamer in the world",
+      "blurb": "Streams Charts data through December 21 puts Pekora at about 37.13 million hours watched, with Kuzuha and Miko also in the top ten. Four VTubers made that top-ten list. Hololive's Year-End Cup and solo live shows helped boost the numbers."
+    },
+    {
+      "num": "03",
+      "color": "#c6ff3d",
+      "date": "31 DEC",
+      "href": "https://bestcalendar.jp/press/168045",
+      "title": "hololive folds its year-end special and countdown live into one 12-hour New Year's Eve stream",
+      "blurb": "Yuku Holo Kuru Holo and the free countdown live share a single stream on Thursday, December 31, with over 40 talents on the year-end special. The countdown live is music-show format with a hololive Dreams special stage. A fan vote for the best hololive song of 2026 goes to a final round during the stream."
+    }
+  ],
+  "indieSubhead": "NO AGENCY, NO PROBLEM — NEWS FROM THE SELF-MADE CORNER OF THE SCENE",
+  "indies": [],
+  "onAirSubhead": "NOTABLE SLOTS WORTH CLEARING YOUR CALENDAR FOR · ALL TIMES LOCAL-ISH",
+  "onAir": [
+    {
+      "when": "THU 31 DEC",
+      "title": "hololive year-end special + countdown live",
+      "desc": "One 12-hour stream, with the free countdown live starting around 22:30 JST. Hashtags #ゆくホロくるホロ2026 and #holocountdown2026.",
+      "tag": "EVENT",
+      "tagColor": "#8b90a8"
+    },
+    {
+      "when": "THU 31 DEC",
+      "title": "Best hololive song of 2026 final vote",
+      "desc": "The runoff voting happens live during the stream through the official hololive app.",
+      "tag": "◆ VOTE",
+      "tagColor": "#c6ff3d"
+    },
+    {
+      "when": "SUN 17 JAN",
+      "title": "Sanrio Virtual Festival 2027 early-ticket bonus deadline",
+      "desc": "Standard Plus tickets bought by this date include a bonus headpiece.",
+      "tag": "◆ DROP",
+      "tagColor": "#c6ff3d"
+    }
+  ],
+  "tea": [
+    {
+      "color": "#ff4fa3",
+      "text": "The rumor mill says the Sanrio Virtual Festival 2027 lineup will once again pull from the big agencies, since last year's mix of Nijisanji, hololive, Nanashi Inc. and Kamitsubaki went over well. Nothing is confirmed, so treat any lineup guess as pure speculation until the follow-up announcement lands."
+    },
+    {
+      "color": "#36d6e7",
+      "text": "Word is that the fan vote for the best hololive song of 2026 is headed for a close final round on New Year's Eve, with the usual ship-war-adjacent campaigning on timelines. Entirely unverified, but it is the kind of thing that never stays polite."
+    }
+  ],
+  "footerNote": "That's the last dispatch of 2026. A holiday-slow week, so we kept it short rather than pad it. See you Monday, January 4, for the next SIGNAL//BOOST. Happy New Year, signal boosters!"
+}
